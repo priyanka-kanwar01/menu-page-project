@@ -1,0 +1,236 @@
+
+/* .roboto-condensed{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+} */
+
+.berkshire-swash-regular {
+  font-family: "Berkshire Swash", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body{
+    /* font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal; */
+  /* margin: 0; */
+  background-image: url("./assets/bg\ image.png");
+  overflow: hidden;
+  /* font-weight: 700; */
+}
+.main{
+    display: flex;
+    height: 100vh;
+}
+.sidebar{
+    background-color: #e8cd979a;
+    width: 340px;
+    border-radius: 1rem;
+    
+}
+.main-content{
+    background-color: #e8cd979e;
+    flex: 1;
+    border-radius: 1rem;
+
+    overflow: auto;
+}
+.order{
+    background-color: rgb(244, 207, 148);
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 72px;
+    display: flex;
+}
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+.nav{
+    background-color: #eedfc148;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 150px;
+    padding: 0.5rem 0.75rem;
+}
+
+.nav-option{
+    line-height: 40px;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+
+.nav-option:hover{
+    font-weight: 800;
+    opacity: 1;
+    border: solid 0.1rem;
+    border-radius: 1rem;
+    border-color: #1212128e;
+    box-shadow: 0 0 10px rgba(0, 0, 0,0.5);
+}
+
+.nav-option i{
+    font-size: 1.25rem;
+}
+
+.nav-option a{
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+.more{
+    background-color: #eedfc148;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    padding: 0.5rem 0.75rem;
+    margin-top: 0.7rem;
+}
+.social{
+    
+    font-size: 900;
+    margin-left: 5%;
+}
+.social i{
+    opacity: 0.5;
+    padding: 0 15px;
+}
+.social i:hover{
+    opacity: 1;
+}
+.head{
+    background-color: #f0d7aa;
+    
+}
+
+.lv{
+    padding-top: 10px;
+    display: flex;
+    
+    
+}
+
+.lv img{
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+    position: relative;
+    left: 25%;
+    
+}
+
+.lv img+div{
+    font-family: "Berkshire Swash", serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+.name{
+    position: relative;
+    left: 30%;
+}
+.v{
+    font-size: 50px;
+}
+.s{
+    font-size: smaller;
+    position: relative;
+    left: 35%;
+
+}
+.menu{
+    position: relative;
+    /* left: 3%; */
+    font-size: 25px;
+    font-weight: 700;
+    background-color: #ecb65358;
+    flex: 1;
+    margin-top: 0.75rem;
+    border-radius: 1rem;
+    padding: 0 1.5rem 0 1.5rem;
+    color: rgb(73, 72, 67);
+    
+}
+
+.menu i{
+    margin-right: 10px;
+    margin-left: 10px;
+    color: rgb(73, 72, 67);
+}
+
+.card{
+    background-color: #dbd0bb58;
+    color: #000;
+    width: 200px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+
+}
+
+.card-img{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.cards-con{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.title{
+    font-weight: 600;
+}
+.price{
+    opacity: 0.8;
+    font-size: 1.4rem;
+}
+p button{
+    background-color: rgb(119, 88, 47);
+    color: aliceblue;
+    border-radius: 0.5rem;
+    position: relative;
+    left: 40%;
+    height: 30px;
+    width: 50px;
+}
+p button:active{
+    background-color: aliceblue;
+    color: rgb(119, 88, 47);
+    box-shadow: 2px 2px 2px 2px #000;
+}
+.footer{
+    height: 100px;
+}
+.order p{
+    font-size: 25px;
+    font-weight: 900;
+}
+.order button{
+    background-color: rgb(119, 88, 47);
+    color: aliceblue;
+    height: 60%;
+    width: 10%;
+    position: relative;
+    left: 80%;
+    top: 20%;
+    border-radius: 0.5rem;
+}
+.order button:active{
+    background-color: aliceblue;
+    color: rgb(119, 88, 47);
+    box-shadow: 2px 2px 2px 2px #000;
+}
